@@ -2,7 +2,7 @@
 
 void setup() {
     Serial.begin(115200);
-    Serial.println("Version 1");
+    Serial.println("Version 2");
 }
 
 void loop() {
